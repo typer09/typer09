@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=Hey%2C+I%27m+Type.;Backend+Developer;Building+scalable+systems;Build.+Break.+Learn.+Repeat." alt="Hey, I'm Type. Backend Developer. Build. Break. Learn. Repeat." />
 
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=typer09&color=0E7490&style=flat-square" alt="Profile views" />
 
 </div>
