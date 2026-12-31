@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:0E4A5C,100:0E7490&text=Nguyen%20Thanh%20Tai&fontColor=E6EDF3&fontSize=46&fontAlignY=38&animation=fadeIn" width="100%" alt="Nguyen Thanh Tai" />
+<img src="./campfire.svg" width="100%" alt="typer09: a pixel knight resting by a campfire between INNOIR and INSIDE OUT banners" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=Hey%2C+I%27m+Type.;Backend+Developer;Building+scalable+systems;Build.+Break.+Learn.+Repeat." alt="Hey, I'm Type. Backend Developer. Build. Break. Learn. Repeat." />
 
@@ -22,14 +22,6 @@ I'm Tài, aka **Type**. I build software with a focus on backend architecture, a
 | **Languages** | <img src="https://skillicons.dev/icons?i=dart,cpp,cs,java,js&theme=dark" height="44" alt="Dart, C++, C#, Java, JavaScript" /> |
 | **Database** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase&theme=dark" height="44" alt="PostgreSQL, MongoDB, Redis, Supabase" /> |
 | **Infrastructure** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git&theme=dark" height="44" alt="Docker, Kubernetes, Linux, Git" /> |
-
-## Selected projects
-
-| Project | What it does | Stack |
-|:--|:--|:--|
-| **FARINA Management System** | Offline-first point of sale | PWA · Supabase |
-| [**Smart Receipt Splitter**](https://github.com/typer09/SmartReceiptSplitter) | Scans a receipt with OCR, splits the bill, creates a payment QR | FastAPI · Flutter |
-| [**Sentiment MVC**](https://github.com/typer09/Sentiment_Analysis_TamThaiTu) | Sentiment analysis web app with a background job queue | Java · JSP/Servlet · PostgreSQL |
 
 ## GitHub activity
 
